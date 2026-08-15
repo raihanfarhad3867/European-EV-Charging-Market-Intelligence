@@ -4,7 +4,7 @@
 
 This project converts official European EV fleet and charging-infrastructure data into a business-development market screen for high-power charging expansion.
 
-![Dashboard preview](outputs/dashboard_preview.png)
+![Dashboard preview](dashboard_preview.png)
 
 ## Why this project
 
