@@ -1,0 +1,1230 @@
+Country,AC_DC,Category,Year,Total_Recharging_Points
+Austria,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,907
+Austria,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,324
+Austria,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,888
+Austria,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,188
+Austria,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,166
+Austria,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,91
+Austria,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,82
+Austria,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,5682
+Austria,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,9427
+Austria,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,13693
+Austria,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,14610
+Austria,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,23373
+Austria,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,24923
+Austria,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,25668
+Austria,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,285
+Austria,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,701
+Austria,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,670
+Austria,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,431
+Austria,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,674
+Austria,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,571
+Austria,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,583
+Austria,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,497
+Austria,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,641
+Austria,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,1072
+Austria,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,1100
+Austria,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,1807
+Austria,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,2709
+Austria,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,2729
+Austria,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,275
+Austria,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,427
+Austria,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,869
+Austria,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,1790
+Austria,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,3401
+Austria,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,4881
+Austria,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,5362
+Austria,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2020,67
+Austria,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,75
+Austria,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,128
+Austria,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,242
+Austria,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,477
+Austria,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,1024
+Austria,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,1270
+Austria,DC,Slow DC recharging point (P < 50kW),2020,391
+Austria,DC,Slow DC recharging point (P < 50kW),2021,144
+Austria,DC,Slow DC recharging point (P < 50kW),2022,264
+Austria,DC,Slow DC recharging point (P < 50kW),2023,275
+Austria,DC,Slow DC recharging point (P < 50kW),2024,523
+Austria,DC,Slow DC recharging point (P < 50kW),2025,507
+Austria,DC,Slow DC recharging point (P < 50kW),2026,413
+Belgium,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,86
+Belgium,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,120
+Belgium,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,242
+Belgium,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,191
+Belgium,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,482
+Belgium,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,388
+Belgium,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,387
+Belgium,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,7125
+Belgium,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,11449
+Belgium,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,22102
+Belgium,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,40528
+Belgium,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,70009
+Belgium,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,88310
+Belgium,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,100476
+Belgium,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,381
+Belgium,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,176
+Belgium,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,570
+Belgium,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,1184
+Belgium,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,1702
+Belgium,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,2888
+Belgium,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,3481
+Belgium,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,102
+Belgium,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,161
+Belgium,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,250
+Belgium,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,663
+Belgium,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,1153
+Belgium,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,1478
+Belgium,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,1575
+Belgium,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,183
+Belgium,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,233
+Belgium,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,478
+Belgium,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,1545
+Belgium,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,2732
+Belgium,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,4404
+Belgium,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,5009
+Belgium,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2020,44
+Belgium,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,67
+Belgium,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,106
+Belgium,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,119
+Belgium,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,512
+Belgium,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,996
+Belgium,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,1288
+Belgium,DC,Slow DC recharging point (P < 50kW),2020,82
+Belgium,DC,Slow DC recharging point (P < 50kW),2021,53
+Belgium,DC,Slow DC recharging point (P < 50kW),2022,82
+Belgium,DC,Slow DC recharging point (P < 50kW),2023,132
+Belgium,DC,Slow DC recharging point (P < 50kW),2024,229
+Belgium,DC,Slow DC recharging point (P < 50kW),2025,243
+Belgium,DC,Slow DC recharging point (P < 50kW),2026,246
+Bulgaria,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,1
+Bulgaria,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,5
+Bulgaria,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,15
+Bulgaria,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,44
+Bulgaria,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,62
+Bulgaria,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,69
+Bulgaria,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,60
+Bulgaria,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,122
+Bulgaria,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,416
+Bulgaria,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,729
+Bulgaria,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,1066
+Bulgaria,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,1596
+Bulgaria,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,1908
+Bulgaria,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,2033
+Bulgaria,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,1
+Bulgaria,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,24
+Bulgaria,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,22
+Bulgaria,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,55
+Bulgaria,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,234
+Bulgaria,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,312
+Bulgaria,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,364
+Bulgaria,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,23
+Bulgaria,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,106
+Bulgaria,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,146
+Bulgaria,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,232
+Bulgaria,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,575
+Bulgaria,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,856
+Bulgaria,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,963
+Bulgaria,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,4
+Bulgaria,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,25
+Bulgaria,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,61
+Bulgaria,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,93
+Bulgaria,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,395
+Bulgaria,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,614
+Bulgaria,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,718
+Bulgaria,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,8
+Bulgaria,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,66
+Bulgaria,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,10
+Bulgaria,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,111
+Bulgaria,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,146
+Bulgaria,DC,Slow DC recharging point (P < 50kW),2020,10
+Bulgaria,DC,Slow DC recharging point (P < 50kW),2021,40
+Bulgaria,DC,Slow DC recharging point (P < 50kW),2022,55
+Bulgaria,DC,Slow DC recharging point (P < 50kW),2023,68
+Bulgaria,DC,Slow DC recharging point (P < 50kW),2024,148
+Bulgaria,DC,Slow DC recharging point (P < 50kW),2025,160
+Bulgaria,DC,Slow DC recharging point (P < 50kW),2026,180
+Croatia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,61
+Croatia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,30
+Croatia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,39
+Croatia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,37
+Croatia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,37
+Croatia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,33
+Croatia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,34
+Croatia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,183
+Croatia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,474
+Croatia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,705
+Croatia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,636
+Croatia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,1214
+Croatia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,1331
+Croatia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,1361
+Croatia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,18
+Croatia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,18
+Croatia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,23
+Croatia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,2
+Croatia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,11
+Croatia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,14
+Croatia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,15
+Croatia,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,78
+Croatia,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,139
+Croatia,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,167
+Croatia,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,258
+Croatia,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,404
+Croatia,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,575
+Croatia,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,569
+Croatia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,49
+Croatia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,56
+Croatia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,68
+Croatia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,82
+Croatia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,107
+Croatia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,224
+Croatia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,254
+Croatia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2020,4
+Croatia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,6
+Croatia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,14
+Croatia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,27
+Croatia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,34
+Croatia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,90
+Croatia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,118
+Croatia,DC,Slow DC recharging point (P < 50kW),2020,24
+Croatia,DC,Slow DC recharging point (P < 50kW),2021,57
+Croatia,DC,Slow DC recharging point (P < 50kW),2022,77
+Croatia,DC,Slow DC recharging point (P < 50kW),2023,32
+Croatia,DC,Slow DC recharging point (P < 50kW),2024,32
+Croatia,DC,Slow DC recharging point (P < 50kW),2025,38
+Croatia,DC,Slow DC recharging point (P < 50kW),2026,41
+Cyprus,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,5
+Cyprus,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,2
+Cyprus,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,2
+Cyprus,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,2
+Cyprus,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,46
+Cyprus,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,60
+Cyprus,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,66
+Cyprus,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,299
+Cyprus,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,469
+Cyprus,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,709
+Cyprus,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,692
+Cyprus,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,1
+Cyprus,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,2
+Cyprus,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,4
+Cyprus,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,4
+Cyprus,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,5
+Cyprus,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,1
+Cyprus,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,14
+Cyprus,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,25
+Cyprus,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,24
+Cyprus,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,23
+Cyprus,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,7
+Cyprus,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,10
+Cyprus,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,18
+Cyprus,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,18
+Cyprus,DC,Slow DC recharging point (P < 50kW),2023,2
+Cyprus,DC,Slow DC recharging point (P < 50kW),2024,2
+Cyprus,DC,Slow DC recharging point (P < 50kW),2025,4
+Cyprus,DC,Slow DC recharging point (P < 50kW),2026,4
+Czech Republic,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,43
+Czech Republic,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,71
+Czech Republic,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,101
+Czech Republic,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,85
+Czech Republic,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,89
+Czech Republic,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,87
+Czech Republic,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,94
+Czech Republic,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,587
+Czech Republic,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,1312
+Czech Republic,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,2654
+Czech Republic,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,3301
+Czech Republic,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,4369
+Czech Republic,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,4971
+Czech Republic,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,4953
+Czech Republic,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,1
+Czech Republic,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,1
+Czech Republic,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,1
+Czech Republic,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,3
+Czech Republic,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,8
+Czech Republic,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,6
+Czech Republic,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,5
+Czech Republic,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,261
+Czech Republic,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,525
+Czech Republic,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,881
+Czech Republic,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,991
+Czech Republic,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,1201
+Czech Republic,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,1384
+Czech Republic,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,1450
+Czech Republic,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,36
+Czech Republic,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,71
+Czech Republic,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,136
+Czech Republic,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,235
+Czech Republic,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,517
+Czech Republic,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,833
+Czech Republic,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,883
+Czech Republic,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2020,6
+Czech Republic,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,13
+Czech Republic,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,20
+Czech Republic,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,26
+Czech Republic,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,64
+Czech Republic,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,134
+Czech Republic,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,170
+Czech Republic,DC,Slow DC recharging point (P < 50kW),2020,97
+Czech Republic,DC,Slow DC recharging point (P < 50kW),2021,9
+Czech Republic,DC,Slow DC recharging point (P < 50kW),2022,24
+Czech Republic,DC,Slow DC recharging point (P < 50kW),2023,23
+Czech Republic,DC,Slow DC recharging point (P < 50kW),2024,111
+Czech Republic,DC,Slow DC recharging point (P < 50kW),2025,159
+Czech Republic,DC,Slow DC recharging point (P < 50kW),2026,168
+Denmark,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,89
+Denmark,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,71
+Denmark,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,2132
+Denmark,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,4975
+Denmark,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,59
+Denmark,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,2399
+Denmark,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,2735
+Denmark,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,2938
+Denmark,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,5309
+Denmark,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,7762
+Denmark,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,15882
+Denmark,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,30315
+Denmark,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,39396
+Denmark,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,42643
+Denmark,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,8
+Denmark,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,6
+Denmark,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,5
+Denmark,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,39
+Denmark,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,58
+Denmark,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,50
+Denmark,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,57
+Denmark,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,195
+Denmark,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,248
+Denmark,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,230
+Denmark,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,410
+Denmark,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,1111
+Denmark,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,1895
+Denmark,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,1829
+Denmark,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,170
+Denmark,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,162
+Denmark,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,601
+Denmark,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,1645
+Denmark,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,3693
+Denmark,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,5176
+Denmark,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,5085
+Denmark,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2020,44
+Denmark,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,34
+Denmark,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,55
+Denmark,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,86
+Denmark,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,567
+Denmark,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,1352
+Denmark,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,2472
+Denmark,DC,Slow DC recharging point (P < 50kW),2020,103
+Denmark,DC,Slow DC recharging point (P < 50kW),2021,13
+Denmark,DC,Slow DC recharging point (P < 50kW),2022,33
+Denmark,DC,Slow DC recharging point (P < 50kW),2023,34
+Denmark,DC,Slow DC recharging point (P < 50kW),2024,66
+Denmark,DC,Slow DC recharging point (P < 50kW),2025,70
+Denmark,DC,Slow DC recharging point (P < 50kW),2026,71
+Estonia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,7
+Estonia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,1
+Estonia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,9
+Estonia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,12
+Estonia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,12
+Estonia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,33
+Estonia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,42
+Estonia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,91
+Estonia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,339
+Estonia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,566
+Estonia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,867
+Estonia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,930
+Estonia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,36
+Estonia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,36
+Estonia,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,21
+Estonia,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,20
+Estonia,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,33
+Estonia,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,94
+Estonia,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,152
+Estonia,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,319
+Estonia,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,345
+Estonia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,1
+Estonia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,1
+Estonia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,17
+Estonia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,93
+Estonia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,193
+Estonia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,434
+Estonia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,588
+Estonia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,4
+Estonia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,4
+Estonia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,16
+Estonia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,18
+Estonia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,38
+Estonia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,44
+Estonia,DC,Slow DC recharging point (P < 50kW),2020,1
+Estonia,DC,Slow DC recharging point (P < 50kW),2021,1
+Estonia,DC,Slow DC recharging point (P < 50kW),2022,2
+Estonia,DC,Slow DC recharging point (P < 50kW),2023,52
+Estonia,DC,Slow DC recharging point (P < 50kW),2024,113
+Estonia,DC,Slow DC recharging point (P < 50kW),2025,270
+Estonia,DC,Slow DC recharging point (P < 50kW),2026,319
+Finland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,25
+Finland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,24
+Finland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,70
+Finland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,26
+Finland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,11
+Finland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,16
+Finland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,11
+Finland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,3289
+Finland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,3983
+Finland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,4383
+Finland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,8400
+Finland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,12244
+Finland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,14176
+Finland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,14753
+Finland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,51
+Finland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,63
+Finland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,58
+Finland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,82
+Finland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,108
+Finland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,260
+Finland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,274
+Finland,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,164
+Finland,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,302
+Finland,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,473
+Finland,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,863
+Finland,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,957
+Finland,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,1109
+Finland,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,1165
+Finland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,69
+Finland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,190
+Finland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,494
+Finland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,1720
+Finland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,2595
+Finland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,3061
+Finland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,3123
+Finland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2020,8
+Finland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,4
+Finland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,12
+Finland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,125
+Finland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,785
+Finland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,1164
+Finland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,1362
+Finland,DC,Slow DC recharging point (P < 50kW),2020,36
+Finland,DC,Slow DC recharging point (P < 50kW),2021,31
+Finland,DC,Slow DC recharging point (P < 50kW),2022,35
+Finland,DC,Slow DC recharging point (P < 50kW),2023,31
+Finland,DC,Slow DC recharging point (P < 50kW),2024,26
+Finland,DC,Slow DC recharging point (P < 50kW),2025,20
+Finland,DC,Slow DC recharging point (P < 50kW),2026,18
+France,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,1227
+France,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,1518
+France,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,1550
+France,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,1784
+France,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,1444
+France,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,1360
+France,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,30077
+France,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,44320
+France,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,60171
+France,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,73798
+France,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,90433
+France,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,98299
+France,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,19718
+France,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,29259
+France,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,39046
+France,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,50373
+France,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,54965
+France,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,53550
+France,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,2085
+France,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,3153
+France,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,7031
+France,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,9819
+France,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,12638
+France,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,13254
+France,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,259
+France,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,2286
+France,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,4583
+France,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,8544
+France,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,18580
+France,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,20462
+France,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,393
+France,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,925
+France,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,4517
+France,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,8012
+France,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,4278
+France,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,4920
+France,DC,Slow DC recharging point (P < 50kW),2021,894
+France,DC,Slow DC recharging point (P < 50kW),2022,1856
+France,DC,Slow DC recharging point (P < 50kW),2023,2357
+France,DC,Slow DC recharging point (P < 50kW),2024,3601
+France,DC,Slow DC recharging point (P < 50kW),2025,4379
+France,DC,Slow DC recharging point (P < 50kW),2026,4706
+Germany,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,907
+Germany,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,1454
+Germany,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,1518
+Germany,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,1313
+Germany,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,1121
+Germany,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,979
+Germany,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,994
+Germany,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,34884
+Germany,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,48335
+Germany,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,68070
+Germany,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,94856
+Germany,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,121408
+Germany,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,145609
+Germany,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,154754
+Germany,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,341
+Germany,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,1252
+Germany,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,1409
+Germany,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,1535
+Germany,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,1955
+Germany,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,3889
+Germany,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,3336
+Germany,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,2619
+Germany,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,2415
+Germany,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,3582
+Germany,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,4829
+Germany,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,7135
+Germany,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,10444
+Germany,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,11196
+Germany,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,1145
+Germany,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,3400
+Germany,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,7568
+Germany,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,14462
+Germany,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,23933
+Germany,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,31782
+Germany,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,33899
+Germany,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2020,533
+Germany,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,557
+Germany,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,933
+Germany,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,1613
+Germany,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,2672
+Germany,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,6356
+Germany,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,8086
+Germany,DC,Slow DC recharging point (P < 50kW),2020,770
+Germany,DC,Slow DC recharging point (P < 50kW),2021,561
+Germany,DC,Slow DC recharging point (P < 50kW),2022,736
+Germany,DC,Slow DC recharging point (P < 50kW),2023,2004
+Germany,DC,Slow DC recharging point (P < 50kW),2024,1734
+Germany,DC,Slow DC recharging point (P < 50kW),2025,1771
+Germany,DC,Slow DC recharging point (P < 50kW),2026,1770
+Greece,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,2
+Greece,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,1
+Greece,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,216
+Greece,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,24
+Greece,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,97
+Greece,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,88
+Greece,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,96
+Greece,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,276
+Greece,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,586
+Greece,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,706
+Greece,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,2906
+Greece,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,6048
+Greece,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,7085
+Greece,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,7550
+Greece,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,8
+Greece,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,10
+Greece,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,25
+Greece,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,20
+Greece,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,22
+Greece,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,22
+Greece,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,24
+Greece,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,5
+Greece,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,6
+Greece,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,19
+Greece,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,134
+Greece,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,537
+Greece,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,875
+Greece,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,1102
+Greece,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,6
+Greece,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,14
+Greece,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,50
+Greece,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,214
+Greece,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,331
+Greece,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,403
+Greece,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,1
+Greece,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,2
+Greece,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,17
+Greece,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,30
+Greece,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,57
+Greece,DC,Slow DC recharging point (P < 50kW),2020,1
+Greece,DC,Slow DC recharging point (P < 50kW),2021,1
+Greece,DC,Slow DC recharging point (P < 50kW),2022,5
+Greece,DC,Slow DC recharging point (P < 50kW),2023,30
+Greece,DC,Slow DC recharging point (P < 50kW),2024,114
+Greece,DC,Slow DC recharging point (P < 50kW),2025,326
+Greece,DC,Slow DC recharging point (P < 50kW),2026,418
+Hungary,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,38
+Hungary,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,59
+Hungary,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,148
+Hungary,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,27
+Hungary,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,15
+Hungary,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,14
+Hungary,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,17
+Hungary,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,1004
+Hungary,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,2182
+Hungary,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,2667
+Hungary,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,2689
+Hungary,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,2943
+Hungary,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,3229
+Hungary,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,3530
+Hungary,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,7
+Hungary,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,56
+Hungary,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,53
+Hungary,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,26
+Hungary,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,212
+Hungary,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,337
+Hungary,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,324
+Hungary,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,109
+Hungary,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,156
+Hungary,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,205
+Hungary,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,196
+Hungary,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,321
+Hungary,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,468
+Hungary,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,556
+Hungary,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,22
+Hungary,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,35
+Hungary,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,56
+Hungary,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,151
+Hungary,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,419
+Hungary,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,663
+Hungary,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,704
+Hungary,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2020,19
+Hungary,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,20
+Hungary,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,20
+Hungary,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,24
+Hungary,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,32
+Hungary,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,73
+Hungary,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,79
+Hungary,DC,Slow DC recharging point (P < 50kW),2020,18
+Hungary,DC,Slow DC recharging point (P < 50kW),2021,126
+Hungary,DC,Slow DC recharging point (P < 50kW),2022,180
+Hungary,DC,Slow DC recharging point (P < 50kW),2023,204
+Hungary,DC,Slow DC recharging point (P < 50kW),2024,233
+Hungary,DC,Slow DC recharging point (P < 50kW),2025,299
+Hungary,DC,Slow DC recharging point (P < 50kW),2026,329
+Ireland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,15
+Ireland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,1
+Ireland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,109
+Ireland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,53
+Ireland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,43
+Ireland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,39
+Ireland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,38
+Ireland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,759
+Ireland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,644
+Ireland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,1678
+Ireland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,2133
+Ireland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,2573
+Ireland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,2574
+Ireland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,2516
+Ireland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,92
+Ireland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,123
+Ireland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,160
+Ireland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,169
+Ireland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,186
+Ireland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,163
+Ireland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,184
+Ireland,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,88
+Ireland,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,123
+Ireland,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,164
+Ireland,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,252
+Ireland,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,403
+Ireland,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,504
+Ireland,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,579
+Ireland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,36
+Ireland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,51
+Ireland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,75
+Ireland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,187
+Ireland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,297
+Ireland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,466
+Ireland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,561
+Ireland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2020,21
+Ireland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,21
+Ireland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,26
+Ireland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,26
+Ireland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,53
+Ireland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,94
+Ireland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,142
+Ireland,DC,Slow DC recharging point (P < 50kW),2020,54
+Ireland,DC,Slow DC recharging point (P < 50kW),2021,2
+Ireland,DC,Slow DC recharging point (P < 50kW),2022,8
+Ireland,DC,Slow DC recharging point (P < 50kW),2023,5
+Ireland,DC,Slow DC recharging point (P < 50kW),2024,33
+Ireland,DC,Slow DC recharging point (P < 50kW),2025,50
+Ireland,DC,Slow DC recharging point (P < 50kW),2026,48
+Italy,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,319
+Italy,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,1356
+Italy,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,5114
+Italy,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,5980
+Italy,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,719
+Italy,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,659
+Italy,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,806
+Italy,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,10087
+Italy,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,18280
+Italy,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,21907
+Italy,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,28758
+Italy,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,46173
+Italy,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,53910
+Italy,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,58368
+Italy,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,113
+Italy,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,229
+Italy,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,540
+Italy,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,457
+Italy,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,911
+Italy,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,915
+Italy,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,810
+Italy,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,395
+Italy,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,930
+Italy,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,1777
+Italy,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,3259
+Italy,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,6390
+Italy,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,9328
+Italy,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,11472
+Italy,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,308
+Italy,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,415
+Italy,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,1162
+Italy,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,2136
+Italy,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,3235
+Italy,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,4307
+Italy,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,5323
+Italy,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2020,72
+Italy,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,123
+Italy,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,202
+Italy,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,279
+Italy,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,401
+Italy,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,479
+Italy,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,817
+Italy,DC,Slow DC recharging point (P < 50kW),2020,270
+Italy,DC,Slow DC recharging point (P < 50kW),2021,32
+Italy,DC,Slow DC recharging point (P < 50kW),2022,153
+Italy,DC,Slow DC recharging point (P < 50kW),2023,244
+Italy,DC,Slow DC recharging point (P < 50kW),2024,360
+Italy,DC,Slow DC recharging point (P < 50kW),2025,441
+Italy,DC,Slow DC recharging point (P < 50kW),2026,538
+Latvia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,112
+Latvia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,142
+Latvia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,142
+Latvia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,2
+Latvia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,142
+Latvia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,135
+Latvia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,133
+Latvia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,33
+Latvia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,62
+Latvia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,185
+Latvia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,293
+Latvia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,532
+Latvia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,746
+Latvia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,798
+Latvia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,1
+Latvia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,2
+Latvia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,2
+Latvia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,2
+Latvia,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,118
+Latvia,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,148
+Latvia,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,148
+Latvia,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,164
+Latvia,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,218
+Latvia,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,299
+Latvia,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,361
+Latvia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,1
+Latvia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,15
+Latvia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,50
+Latvia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,199
+Latvia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,730
+Latvia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,818
+Latvia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2020,1
+Latvia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,2
+Latvia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,2
+Latvia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,6
+Latvia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,6
+Latvia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,11
+Latvia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,21
+Latvia,DC,Slow DC recharging point (P < 50kW),2020,2
+Latvia,DC,Slow DC recharging point (P < 50kW),2021,4
+Latvia,DC,Slow DC recharging point (P < 50kW),2022,14
+Latvia,DC,Slow DC recharging point (P < 50kW),2023,19
+Latvia,DC,Slow DC recharging point (P < 50kW),2024,58
+Latvia,DC,Slow DC recharging point (P < 50kW),2025,128
+Latvia,DC,Slow DC recharging point (P < 50kW),2026,135
+Lithuania,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,46
+Lithuania,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,46
+Lithuania,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,45
+Lithuania,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,117
+Lithuania,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,127
+Lithuania,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,114
+Lithuania,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,118
+Lithuania,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,24
+Lithuania,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,25
+Lithuania,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,326
+Lithuania,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,908
+Lithuania,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,1567
+Lithuania,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,2195
+Lithuania,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,3919
+Lithuania,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,14
+Lithuania,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,13
+Lithuania,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,435
+Lithuania,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,458
+Lithuania,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,4
+Lithuania,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,5
+Lithuania,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,3
+Lithuania,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,154
+Lithuania,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,433
+Lithuania,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,585
+Lithuania,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,813
+Lithuania,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,1
+Lithuania,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,3
+Lithuania,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,6
+Lithuania,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,61
+Lithuania,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,501
+Lithuania,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,913
+Lithuania,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,1315
+Lithuania,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2020,6
+Lithuania,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,6
+Lithuania,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,6
+Lithuania,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,20
+Lithuania,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,21
+Lithuania,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,60
+Lithuania,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,114
+Lithuania,DC,Slow DC recharging point (P < 50kW),2020,42
+Lithuania,DC,Slow DC recharging point (P < 50kW),2021,42
+Lithuania,DC,Slow DC recharging point (P < 50kW),2022,42
+Lithuania,DC,Slow DC recharging point (P < 50kW),2023,39
+Lithuania,DC,Slow DC recharging point (P < 50kW),2024,285
+Lithuania,DC,Slow DC recharging point (P < 50kW),2025,411
+Lithuania,DC,Slow DC recharging point (P < 50kW),2026,411
+Luxembourg,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,1
+Luxembourg,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,12
+Luxembourg,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,1
+Luxembourg,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,1
+Luxembourg,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,2
+Luxembourg,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,2
+Luxembourg,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,2
+Luxembourg,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,1052
+Luxembourg,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,1008
+Luxembourg,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,2251
+Luxembourg,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,2130
+Luxembourg,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,2295
+Luxembourg,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,2716
+Luxembourg,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,4132
+Luxembourg,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,12
+Luxembourg,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,13
+Luxembourg,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,11
+Luxembourg,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,3
+Luxembourg,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,1
+Luxembourg,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,1
+Luxembourg,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,16
+Luxembourg,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,23
+Luxembourg,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,33
+Luxembourg,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,65
+Luxembourg,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,83
+Luxembourg,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,4
+Luxembourg,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,4
+Luxembourg,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,41
+Luxembourg,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,51
+Luxembourg,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,240
+Luxembourg,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,299
+Luxembourg,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,305
+Luxembourg,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,2
+Luxembourg,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,49
+Luxembourg,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,105
+Luxembourg,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,67
+Luxembourg,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,144
+Luxembourg,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,216
+Luxembourg,DC,Slow DC recharging point (P < 50kW),2020,7
+Luxembourg,DC,Slow DC recharging point (P < 50kW),2021,7
+Luxembourg,DC,Slow DC recharging point (P < 50kW),2022,2
+Luxembourg,DC,Slow DC recharging point (P < 50kW),2023,1
+Luxembourg,DC,Slow DC recharging point (P < 50kW),2024,1
+Luxembourg,DC,Slow DC recharging point (P < 50kW),2025,1
+Luxembourg,DC,Slow DC recharging point (P < 50kW),2026,2
+Malta,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,4
+Malta,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,97
+Malta,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,95
+Malta,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,12
+Malta,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,101
+Malta,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,116
+Malta,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,109
+Malta,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,110
+Malta,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,4
+Malta,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,4
+Malta,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,4
+Netherlands,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,259
+Netherlands,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,1753
+Netherlands,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,2694
+Netherlands,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,2778
+Netherlands,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,3436
+Netherlands,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,1662
+Netherlands,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,1660
+Netherlands,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,59921
+Netherlands,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,77334
+Netherlands,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,104238
+Netherlands,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,132309
+Netherlands,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,171582
+Netherlands,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,192787
+Netherlands,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,212230
+Netherlands,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,2863
+Netherlands,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,3813
+Netherlands,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,4624
+Netherlands,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,5474
+Netherlands,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,2688
+Netherlands,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,1837
+Netherlands,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,1970
+Netherlands,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,399
+Netherlands,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,503
+Netherlands,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,628
+Netherlands,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,729
+Netherlands,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,802
+Netherlands,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,982
+Netherlands,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,1232
+Netherlands,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,781
+Netherlands,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,1008
+Netherlands,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,1853
+Netherlands,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,2761
+Netherlands,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,3611
+Netherlands,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,4306
+Netherlands,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,4464
+Netherlands,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2020,64
+Netherlands,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,86
+Netherlands,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,83
+Netherlands,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,196
+Netherlands,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,601
+Netherlands,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,966
+Netherlands,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,1161
+Netherlands,DC,Slow DC recharging point (P < 50kW),2020,170
+Netherlands,DC,Slow DC recharging point (P < 50kW),2021,91
+Netherlands,DC,Slow DC recharging point (P < 50kW),2022,190
+Netherlands,DC,Slow DC recharging point (P < 50kW),2023,203
+Netherlands,DC,Slow DC recharging point (P < 50kW),2024,280
+Netherlands,DC,Slow DC recharging point (P < 50kW),2025,293
+Netherlands,DC,Slow DC recharging point (P < 50kW),2026,359
+Poland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,118
+Poland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,175
+Poland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,213
+Poland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,77
+Poland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,290
+Poland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,274
+Poland,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,276
+Poland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,1042
+Poland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,1784
+Poland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,2338
+Poland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,4335
+Poland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,6190
+Poland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,8063
+Poland,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,8369
+Poland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,1
+Poland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,27
+Poland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,46
+Poland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,65
+Poland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,69
+Poland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,61
+Poland,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,131
+Poland,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,160
+Poland,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,412
+Poland,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,572
+Poland,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,1127
+Poland,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,2053
+Poland,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,3966
+Poland,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,4112
+Poland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,30
+Poland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,48
+Poland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,100
+Poland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,231
+Poland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,595
+Poland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,1327
+Poland,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,1597
+Poland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2020,121
+Poland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,8
+Poland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,20
+Poland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,66
+Poland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,100
+Poland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,426
+Poland,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,574
+Poland,DC,Slow DC recharging point (P < 50kW),2020,114
+Poland,DC,Slow DC recharging point (P < 50kW),2021,56
+Poland,DC,Slow DC recharging point (P < 50kW),2022,160
+Poland,DC,Slow DC recharging point (P < 50kW),2023,190
+Poland,DC,Slow DC recharging point (P < 50kW),2024,258
+Poland,DC,Slow DC recharging point (P < 50kW),2025,404
+Poland,DC,Slow DC recharging point (P < 50kW),2026,468
+Portugal,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,127
+Portugal,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,386
+Portugal,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,1199
+Portugal,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,557
+Portugal,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,530
+Portugal,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,499
+Portugal,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,525
+Portugal,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,1051
+Portugal,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,2069
+Portugal,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,3898
+Portugal,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,4334
+Portugal,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,7470
+Portugal,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,9411
+Portugal,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,10598
+Portugal,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,870
+Portugal,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,639
+Portugal,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,126
+Portugal,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,691
+Portugal,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,809
+Portugal,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,744
+Portugal,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,1077
+Portugal,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,178
+Portugal,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,456
+Portugal,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,879
+Portugal,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,1367
+Portugal,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,2429
+Portugal,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,3510
+Portugal,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,4062
+Portugal,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,78
+Portugal,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,101
+Portugal,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,292
+Portugal,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,229
+Portugal,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,648
+Portugal,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,1151
+Portugal,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,1484
+Portugal,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,16
+Portugal,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,51
+Portugal,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,51
+Portugal,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,50
+Portugal,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,208
+Portugal,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,385
+Portugal,DC,Slow DC recharging point (P < 50kW),2020,49
+Portugal,DC,Slow DC recharging point (P < 50kW),2021,19
+Portugal,DC,Slow DC recharging point (P < 50kW),2022,88
+Portugal,DC,Slow DC recharging point (P < 50kW),2023,76
+Portugal,DC,Slow DC recharging point (P < 50kW),2024,183
+Portugal,DC,Slow DC recharging point (P < 50kW),2025,124
+Portugal,DC,Slow DC recharging point (P < 50kW),2026,148
+Romania,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,10
+Romania,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,33
+Romania,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,38
+Romania,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,51
+Romania,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,57
+Romania,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,71
+Romania,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,89
+Romania,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,309
+Romania,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,771
+Romania,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,1024
+Romania,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,1755
+Romania,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,2596
+Romania,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,3489
+Romania,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,4547
+Romania,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,7
+Romania,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,6
+Romania,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,5
+Romania,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,11
+Romania,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,7
+Romania,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,16
+Romania,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,65
+Romania,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,104
+Romania,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,211
+Romania,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,157
+Romania,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,478
+Romania,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,1059
+Romania,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,1823
+Romania,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,2371
+Romania,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,1
+Romania,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,8
+Romania,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,45
+Romania,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,188
+Romania,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,542
+Romania,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,1400
+Romania,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,1800
+Romania,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,31
+Romania,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,9
+Romania,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,43
+Romania,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,94
+Romania,DC,Slow DC recharging point (P < 50kW),2020,46
+Romania,DC,Slow DC recharging point (P < 50kW),2021,68
+Romania,DC,Slow DC recharging point (P < 50kW),2022,210
+Romania,DC,Slow DC recharging point (P < 50kW),2023,240
+Romania,DC,Slow DC recharging point (P < 50kW),2024,296
+Romania,DC,Slow DC recharging point (P < 50kW),2025,270
+Romania,DC,Slow DC recharging point (P < 50kW),2026,325
+Slovakia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,12
+Slovakia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,53
+Slovakia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,87
+Slovakia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,81
+Slovakia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,28
+Slovakia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,22
+Slovakia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,20
+Slovakia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,226
+Slovakia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,967
+Slovakia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,1600
+Slovakia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,1593
+Slovakia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,2142
+Slovakia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,2586
+Slovakia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,2618
+Slovakia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,10
+Slovakia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,17
+Slovakia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,16
+Slovakia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,23
+Slovakia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,24
+Slovakia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,25
+Slovakia,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,94
+Slovakia,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,160
+Slovakia,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,361
+Slovakia,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,426
+Slovakia,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,546
+Slovakia,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,733
+Slovakia,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,736
+Slovakia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,32
+Slovakia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,33
+Slovakia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,99
+Slovakia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,174
+Slovakia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,363
+Slovakia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,573
+Slovakia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,645
+Slovakia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2020,4
+Slovakia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,2
+Slovakia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,11
+Slovakia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,18
+Slovakia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,62
+Slovakia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,153
+Slovakia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,183
+Slovakia,DC,Slow DC recharging point (P < 50kW),2020,57
+Slovakia,DC,Slow DC recharging point (P < 50kW),2021,16
+Slovakia,DC,Slow DC recharging point (P < 50kW),2022,57
+Slovakia,DC,Slow DC recharging point (P < 50kW),2023,72
+Slovakia,DC,Slow DC recharging point (P < 50kW),2024,84
+Slovakia,DC,Slow DC recharging point (P < 50kW),2025,88
+Slovakia,DC,Slow DC recharging point (P < 50kW),2026,88
+Slovenia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,32
+Slovenia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,43
+Slovenia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,54
+Slovenia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,58
+Slovenia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,46
+Slovenia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,41
+Slovenia,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,38
+Slovenia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,254
+Slovenia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,1016
+Slovenia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,1269
+Slovenia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,1273
+Slovenia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,1699
+Slovenia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,1978
+Slovenia,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,2076
+Slovenia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,7
+Slovenia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,8
+Slovenia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,48
+Slovenia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,15
+Slovenia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,18
+Slovenia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,22
+Slovenia,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,20
+Slovenia,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,31
+Slovenia,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,90
+Slovenia,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,113
+Slovenia,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,124
+Slovenia,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,176
+Slovenia,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,186
+Slovenia,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,205
+Slovenia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,14
+Slovenia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,20
+Slovenia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,20
+Slovenia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,40
+Slovenia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,93
+Slovenia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,171
+Slovenia,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,213
+Slovenia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2020,18
+Slovenia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,28
+Slovenia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,48
+Slovenia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,45
+Slovenia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,59
+Slovenia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,51
+Slovenia,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,55
+Slovenia,DC,Slow DC recharging point (P < 50kW),2020,7
+Slovenia,DC,Slow DC recharging point (P < 50kW),2021,42
+Slovenia,DC,Slow DC recharging point (P < 50kW),2022,49
+Slovenia,DC,Slow DC recharging point (P < 50kW),2023,53
+Slovenia,DC,Slow DC recharging point (P < 50kW),2024,65
+Slovenia,DC,Slow DC recharging point (P < 50kW),2025,96
+Slovenia,DC,Slow DC recharging point (P < 50kW),2026,95
+Spain,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,417
+Spain,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,910
+Spain,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,2088
+Spain,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,2609
+Spain,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,1829
+Spain,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,1663
+Spain,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,1850
+Spain,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,3480
+Spain,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,5103
+Spain,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,13195
+Spain,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,18537
+Spain,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,32236
+Spain,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,31000
+Spain,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,34655
+Spain,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,704
+Spain,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,954
+Spain,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,3064
+Spain,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,3784
+Spain,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,1917
+Spain,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,2295
+Spain,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,1957
+Spain,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,612
+Spain,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,839
+Spain,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,2646
+Spain,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,3419
+Spain,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,5790
+Spain,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,7089
+Spain,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,8486
+Spain,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,226
+Spain,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,342
+Spain,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,638
+Spain,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,1278
+Spain,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,2465
+Spain,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,3369
+Spain,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,4059
+Spain,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2020,34
+Spain,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,52
+Spain,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,160
+Spain,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,319
+Spain,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,433
+Spain,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,853
+Spain,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,995
+Spain,DC,Slow DC recharging point (P < 50kW),2020,268
+Spain,DC,Slow DC recharging point (P < 50kW),2021,391
+Spain,DC,Slow DC recharging point (P < 50kW),2022,299
+Spain,DC,Slow DC recharging point (P < 50kW),2023,426
+Spain,DC,Slow DC recharging point (P < 50kW),2024,543
+Spain,DC,Slow DC recharging point (P < 50kW),2025,633
+Spain,DC,Slow DC recharging point (P < 50kW),2026,581
+Sweden,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2020,280
+Sweden,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2021,239
+Sweden,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2022,389
+Sweden,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2023,280
+Sweden,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2024,269
+Sweden,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2025,161
+Sweden,AC,"Fast AC recharging point, triple-phase (P > 22kW)",2026,280
+Sweden,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2020,9376
+Sweden,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2021,13038
+Sweden,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2022,17584
+Sweden,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2023,24817
+Sweden,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2024,36026
+Sweden,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2025,42565
+Sweden,AC,"Medium-speed AC recharging point, triple-phase (7.4kW ≤ P ≤ 22kW)",2026,45716
+Sweden,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2020,3305
+Sweden,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2021,3723
+Sweden,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2022,3918
+Sweden,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2023,7316
+Sweden,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2024,8936
+Sweden,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2025,9215
+Sweden,AC,"Slow AC recharging point, single-phase (P < 7.4kW)",2026,8799
+Sweden,DC,Fast DC recharging point (50kW ≤ P <150kW),2020,460
+Sweden,DC,Fast DC recharging point (50kW ≤ P <150kW),2021,752
+Sweden,DC,Fast DC recharging point (50kW ≤ P <150kW),2022,804
+Sweden,DC,Fast DC recharging point (50kW ≤ P <150kW),2023,1015
+Sweden,DC,Fast DC recharging point (50kW ≤ P <150kW),2024,1299
+Sweden,DC,Fast DC recharging point (50kW ≤ P <150kW),2025,932
+Sweden,DC,Fast DC recharging point (50kW ≤ P <150kW),2026,993
+Sweden,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2020,446
+Sweden,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2021,542
+Sweden,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2022,1324
+Sweden,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2023,3250
+Sweden,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2024,5704
+Sweden,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2025,6920
+Sweden,DC,Level 1 - Ultra-fast DC recharging point (150kW ≤ P < 350kW),2026,7239
+Sweden,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2020,116
+Sweden,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2021,94
+Sweden,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2022,247
+Sweden,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2023,432
+Sweden,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2024,1467
+Sweden,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2025,2647
+Sweden,DC,Level 2 - Ultra-fast DC recharging point (P ≥ 350kW),2026,2979
+Sweden,DC,Slow DC recharging point (P < 50kW),2020,344
+Sweden,DC,Slow DC recharging point (P < 50kW),2021,35
+Sweden,DC,Slow DC recharging point (P < 50kW),2022,91
+Sweden,DC,Slow DC recharging point (P < 50kW),2023,56
+Sweden,DC,Slow DC recharging point (P < 50kW),2024,77
+Sweden,DC,Slow DC recharging point (P < 50kW),2025,77
+Sweden,DC,Slow DC recharging point (P < 50kW),2026,68

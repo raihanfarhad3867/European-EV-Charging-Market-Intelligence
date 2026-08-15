@@ -1,0 +1,11 @@
+Field,Meaning
+Expansion_Opportunity_Score,0–100 independent market-opportunity model output
+BEV_Stock_Q1_2026,"EAFO battery-electric passenger-car stock, Q1 2026"
+BEV_Fleet_Share_2025,BEV share of total passenger-car fleet in 2025
+BEV_Growth_2024_2025,Annual BEV stock growth from 2024 to 2025
+Public_Points_May_2026,Publicly accessible recharging points in EAFO export through May 2026
+UltraFast_150plus_May_2026,Public DC recharging points rated at least 150 kW
+BEVs_per_150plus_Point,Demand-pressure proxy: BEV stock divided by 150kW+ points
+150plus_per_1000_BEVs,HPC supply-density proxy
+ML_Forecast_BEV_Stock_End_2026,Portfolio model estimate of end-2026 BEV stock
+Priority_Tier,Rank-based business-development screening tier
